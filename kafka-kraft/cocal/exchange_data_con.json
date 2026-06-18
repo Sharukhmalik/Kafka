@@ -1,0 +1,223 @@
+[
+  {
+    "key": "exchange_eur",
+    "value": {
+      "success": true,
+      "timestamp": 1751306717,
+      "base": "EUR",
+      "date": "2025-06-30",
+      "rates": {
+        "GBP": 0.858017,
+        "JPY": 169.730858
+      }
+    }
+  },
+  {
+    "key": "exchange_eur",
+    "value": {
+      "success": true,
+      "timestamp": 1751310005,
+      "base": "EUR",
+      "date": "2025-06-30",
+      "rates": {
+        "GBP": 0.858401,
+        "JPY": 169.808357
+      }
+    }
+  },
+  {
+    "key": "exchange_eur",
+    "value": {
+      "success": true,
+      "timestamp": 1751310005,
+      "base": "EUR",
+      "date": "2025-06-30",
+      "rates": {
+        "GBP": 0.858401,
+        "JPY": 169.808357
+      }
+    }
+  },
+  {
+    "key": "exchange_eur",
+    "value": {
+      "success": true,
+      "timestamp": 1751310005,
+      "base": "EUR",
+      "date": "2025-06-30",
+      "rates": {
+        "GBP": 0.858401,
+        "JPY": 169.808357
+      }
+    }
+  },
+  {
+    "key": "exchange_eur",
+    "value": {
+      "success": true,
+      "timestamp": 1751310005,
+      "base": "EUR",
+      "date": "2025-06-30",
+      "rates": {
+        "GBP": 0.858401,
+        "JPY": 169.808357
+      }
+    }
+  },
+  {
+    "key": "exchange_eur",
+    "value": {
+      "success": true,
+      "timestamp": 1751359515,
+      "base": "EUR",
+      "date": "2025-07-01",
+      "rates": {
+        "GBP": 0.85651,
+        "JPY": 168.658076
+      }
+    }
+  },
+  {
+    "key": "exchange_eur",
+    "value": {
+      "success": true,
+      "timestamp": 1751359515,
+      "base": "EUR",
+      "date": "2025-07-01",
+      "rates": {
+        "GBP": 0.85651,
+        "JPY": 168.658076
+      }
+    }
+  },
+  {
+    "key": "exchange_eur",
+    "value": {
+      "success": true,
+      "timestamp": 1751359515,
+      "base": "EUR",
+      "date": "2025-07-01",
+      "rates": {
+        "GBP": 0.85651,
+        "JPY": 168.658076
+      }
+    }
+  },
+  {
+    "key": "exchange_eur",
+    "value": {
+      "success": true,
+      "timestamp": 1751362815,
+      "base": "EUR",
+      "date": "2025-07-01",
+      "rates": {
+        "GBP": 0.858122,
+        "JPY": 168.874127
+      }
+    }
+  },
+  {
+    "key": "exchange_eur",
+    "value": {
+      "success": true,
+      "timestamp": 1751719215,
+      "base": "EUR",
+      "date": "2025-07-05",
+      "rates": {
+        "GBP": 0.862601,
+        "JPY": 170.275556
+      }
+    }
+  },
+  {
+    "key": "exchange_eur",
+    "value": {
+      "success": true,
+      "timestamp": 1751729116,
+      "base": "EUR",
+      "date": "2025-07-05",
+      "rates": {
+        "GBP": 0.862601,
+        "JPY": 170.275556
+      }
+    }
+  },
+  {
+    "key": "exchange_eur",
+    "value": {
+      "success": true,
+      "timestamp": 1751729116,
+      "base": "EUR",
+      "date": "2025-07-05",
+      "rates": {
+        "GBP": 0.862601,
+        "JPY": 170.275556
+      }
+    }
+  },
+  {
+    "key": "exchange_eur",
+    "value": {
+      "success": true,
+      "timestamp": 1751362815,
+      "base": "EUR",
+      "date": "2025-07-01",
+      "rates": {
+        "GBP": 0.858122,
+        "JPY": 168.874127
+      }
+    }
+  },
+  {
+    "key": "exchange_eur",
+    "value": {
+      "success": true,
+      "timestamp": 1751719215,
+      "base": "EUR",
+      "date": "2025-07-05",
+      "rates": {
+        "GBP": 0.862601,
+        "JPY": 170.275556
+      }
+    }
+  },
+  {
+    "key": "exchange_eur",
+    "value": {
+      "success": true,
+      "timestamp": 1751729116,
+      "base": "EUR",
+      "date": "2025-07-05",
+      "rates": {
+        "GBP": 0.862601,
+        "JPY": 170.275556
+      }
+    }
+  },
+  {
+    "key": "exchange_eur",
+    "value": {
+      "success": true,
+      "timestamp": 1751729116,
+      "base": "EUR",
+      "date": "2025-07-05",
+      "rates": {
+        "GBP": 0.862601,
+        "JPY": 170.275556
+      }
+    }
+  },
+  {
+    "key": "exchange_eur",
+    "value": {
+      "success": true,
+      "timestamp": 1752062405,
+      "base": "EUR",
+      "date": "2025-07-09",
+      "rates": {
+        "GBP": 0.861121,
+        "JPY": 171.575954
+      }
+    }
+  }
+]
